@@ -22,7 +22,7 @@ import androidx.swiperefreshlayout.widget.SwipeRefreshLayout;
 
 public class MainActivity extends Activity {
 
-    private static final String HOME_URL = "https://fa.ifilmtv.ir/";
+    private static final String HOME_URL = "https://ar.ifilmtv.ir/";
     private static final String ALLOWED_DOMAIN = "ifilmtv.ir";
 
     private WebView web;
